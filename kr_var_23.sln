@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{13B669BE-BB05-4DDF-9536-439F39A36129}") = "kr_var_23", "kr_var_23.phpproj", "{BECFB232-E29B-C606-C46D-DA0D4FDAFEA9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BECFB232-E29B-C606-C46D-DA0D4FDAFEA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BECFB232-E29B-C606-C46D-DA0D4FDAFEA9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BECFB232-E29B-C606-C46D-DA0D4FDAFEA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BECFB232-E29B-C606-C46D-DA0D4FDAFEA9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B3ECC265-4666-4FFD-A355-C3758C3E64DB}
+	EndGlobalSection
+EndGlobal

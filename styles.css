@@ -1,0 +1,95 @@
+body {
+    background: url('/background_auto.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #d3d3d3;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+
+.container {
+    background: rgba(45, 45, 45, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.table {
+    background: #3a3a3a;
+    color: #d3d3d3;
+}
+
+.table th {
+    background: #1c2526;
+    color: #ffffff;
+}
+
+.table td {
+    border-color: #4a4a4a;
+}
+
+.btn-custom {
+    background-color: #1c2526;
+    color: #d3d3d3;
+    border: 1px solid #4a4a4a;
+}
+
+.btn-custom:hover {
+    background-color: #4a4a4a;
+    color: #ffffff;
+}
+
+.btn-danger-custom {
+    background-color: #4a1c1c;
+    color: #d3d3d3;
+    border: 1px solid #7a2e2e;
+}
+
+.btn-danger-custom:hover {
+    background-color: #7a2e2e;
+    color: #ffffff;
+}
+
+.btn-success-custom {
+    background-color: #1c3b26;
+    color: #d3d3d3;
+    border: 1px solid #2e7a4a;
+}
+
+.btn-success-custom:hover {
+    background-color: #2e7a4a;
+    color: #ffffff;
+}
+
+.alert {
+    background: #4a4a4a;
+    color: #ffffff;
+    border-color: #6a6a6a;
+}
+
+.form-control {
+    background: #3a3a3a;
+    color: #d3d3d3;
+    border-color: #4a4a4a;
+}
+
+.form-control:focus {
+    background: #3a3a3a;
+    color: #d3d3d3;
+    border-color: #6a6a6a;
+    box-shadow: 0 0 5px rgba(106, 106, 106, 0.5);
+}
